@@ -29,7 +29,6 @@
 1. Portfolio guidance 
 2. Show my personality 
 	* Wendy - Friendly
-	*   
 
 ## Reference
 [Landbot.io | Build Conversational Websites](https://landbot.io/?utm_expid=150229575-6.am2sKT3ATV247ICOlv1asQ.0)
